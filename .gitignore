@@ -1,0 +1,42 @@
+# Unity gerado
+Library/
+Temp/
+Obj/
+Build/
+Logs/
+UserSettings/
+MemoryCaptures/
+Packages/PackageCache/
+
+# Cache de compilação / artefatos
+*.pidb
+*.mdb
+*.pdb
+*.svd
+*.orig
+
+# IDEs
+*.csproj
+*.sln
+*.user
+.vs/
+.idea/
+
+# Pacotes / backups
+*.unitypackage
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Python (ML-Agents)
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Resultados de treino grandes (ajuste se quiser versionar modelos)
+results/
+
+# Logs diversos
+*.log
