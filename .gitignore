@@ -23,7 +23,7 @@ Packages/PackageCache/
 .idea/
 
 # Pacotes / backups
-*.unitypackage
+#*.unitypackage
 
 # SO
 .DS_Store
