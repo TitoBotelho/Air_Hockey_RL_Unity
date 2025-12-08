@@ -2,6 +2,8 @@
 
 Air Hockey project with agents trained using Unity ML-Agents.
 
+<img src="https://github.com/user-attachments/assets/ddf7415c-efd2-48dd-ba6e-c186e3ebf64b" width="800" alt="Air Hockey screenshot" />
+
 
 ## Requirements / Packages
 
