@@ -51,5 +51,6 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "Air Hockey.sln"
+    "dotnet.defaultSolution": "Air Hockey.sln",
+    "idf.pythonInstallPath": "/usr/bin/python3"
 }

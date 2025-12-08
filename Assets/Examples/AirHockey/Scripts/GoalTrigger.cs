@@ -45,6 +45,6 @@ public class GoalTrigger : MonoBehaviour
         }
 
         if (side == Side.Blue) env.GoalScoredBlue();
-        else env.GoalScoredRed();
+        if (side == Side.Red) env.GoalScoredRed();
     }
 }
